@@ -10,6 +10,9 @@ public static void main(String[] args) {
 	float sueldo;
 	char sexo;
 	int menuPri;
+	
+	System.out.println("Hola mundo");
+	System.out.println("tienes un" + 100);
 	Empleados empleado;
 	Implementacion imp = new Implementacion();
 	do {
