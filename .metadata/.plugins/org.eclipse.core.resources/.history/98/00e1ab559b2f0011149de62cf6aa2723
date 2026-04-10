@@ -1,0 +1,28 @@
+package Main;
+
+import java.util.Arrays;
+
+public class ordennumeros {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int[] num = {250, 100, 23, 145, 122, 432, 107, 109, 265, 194, 1 };
+		int maximo = 432;
+
+		for (int i = 1; i <= maximo; i++) {
+		    for (int num1 : num) {
+		        if (num1 == i) {
+		            System.out.print(num1 + ", "); 
+	}
+		    }}
+
+	System.out.println("\n manera numero 2, ");
+	int[] numeros = {250, 100, 23, 145, 122, 432, 107, 109, 265, 194, 1};
+
+    Arrays.sort(numeros);
+
+    for (int n : numeros) {
+        System.out.println(n);
+    }
+	}
+}

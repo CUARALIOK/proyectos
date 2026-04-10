@@ -1,0 +1,44 @@
+package Main;
+
+import java.lang.reflect.Array;
+import java.util.Scanner;
+
+import LogicaMetodos.Implementacion;
+
+public class Elecciones {
+
+public static void main(String[] args) {
+	
+	Scanner lectura = null;
+	
+	int candidatos, votantes, eleccion;
+	Implementacion imp = new Implementacion();
+	
+	
+	do {
+		System.out.println("		Votaciones		");
+		System.out.println("El programa funciona de la siguiente manera: ");
+		System.out.println("Primero se pediran la cantidad de candidatos y la cantidad de votantes");
+		System.out.println("luego se pedira el nombre de los candidatos y finalmente se haran las votaciones");
+		System.out.println("Porfavor ponga la cantidad de candidatos a elegir");
+		lectura = new Scanner(System.in);
+		candidatos = lectura.nextInt();
+		System.out.println("Escriba la cantidad de votantes");
+		lectura = new Scanner(System.in);
+		votantes = lectura.nextInt();
+		
+		
+		
+		lectura= new Scanner(System.in);
+		eleccion = lectura.nextInt();
+		switch(eleccion){
+		case 1:
+			
+			break;
+		}
+	}while (true);
+	
+}
+	
+
+}

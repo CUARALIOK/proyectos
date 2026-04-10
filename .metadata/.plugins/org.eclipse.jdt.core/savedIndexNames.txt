@@ -1,0 +1,18 @@
+INDEX VERSION 1.131+C:\Users\gus\Desktop\CursoJava\ProyectosdePoo\.metadata\.plugins\org.eclipse.jdt.core
+2313307569.index
+2957992763.index
+1331599670.index
+1303172543.index
+2381895366.index
+1020261894.index
+1865797976.index
+1970786296.index
+2421301137.index
+479420559.index
+1339638772.index
+2254789800.index
+4061933179.index
+2163702587.index
+2504808581.index
+2555592656.index
+1133469431.index

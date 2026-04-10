@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="Dominio.Zapatos"/>
+    <fullyQualifiedTypeName name="Dominio.Ropa"/>
+    <fullyQualifiedTypeName name="Dominio.Alumnos"/>
+    <fullyQualifiedTypeName name="Dominio.Computadoras"/>
+    <fullyQualifiedTypeName name="java.nio.file.ReadOnlyFileSystemException"/>
+    <fullyQualifiedTypeName name="Dominio.Empleados"/>
+    <fullyQualifiedTypeName name="Dominio.Clientes"/>
+    <fullyQualifiedTypeName name="java.lang.ArrayIndexOutOfBoundsException"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+    <fullyQualifiedTypeName name="java.lang.Exception"/>
+    <fullyQualifiedTypeName name="java.util.zip.Inflater"/>
+    <fullyQualifiedTypeName name="Interface.Metodos"/>
+    <fullyQualifiedTypeName name="java.util.HashMap"/>
+    <fullyQualifiedTypeName name="Dominio.Informatica"/>
+    <fullyQualifiedTypeName name="LogicaMetodos.Implementacion"/>
+    <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="java.lang.reflect.Array"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="Dominio.CandiVotan"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+</qualifiedTypeNameHistroy>
